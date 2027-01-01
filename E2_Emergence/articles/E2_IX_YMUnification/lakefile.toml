@@ -1,0 +1,9 @@
+name = "E2_IX_YMUnification"
+version = "0.2.0"
+defaultTargets = ["E2_IX_YMUnification"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "E2_IX_YMUnification"

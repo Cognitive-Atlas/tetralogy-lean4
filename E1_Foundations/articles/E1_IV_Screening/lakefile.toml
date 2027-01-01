@@ -1,0 +1,9 @@
+name = "E1_IV_Screening"
+version = "0.1.0"
+defaultTargets = ["E1_IV_Screening"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "E1_IV_Screening"

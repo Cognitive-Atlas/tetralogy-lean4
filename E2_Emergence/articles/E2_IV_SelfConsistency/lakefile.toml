@@ -1,0 +1,9 @@
+name = "E2_IV_SelfConsistency"
+version = "0.2.0"
+defaultTargets = ["E2_IV_SelfConsistency"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "E2_IV_SelfConsistency"

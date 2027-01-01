@@ -1,0 +1,9 @@
+name = "E2_XIII_SMClosure"
+version = "0.1.0"
+defaultTargets = ["E2_XIII_SMClosure"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "E2_XIII_SMClosure"

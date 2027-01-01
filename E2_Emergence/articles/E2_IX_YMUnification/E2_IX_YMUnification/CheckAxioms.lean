@@ -1,0 +1,22 @@
+import E2_IX_YMUnification
+
+#print axioms E2_IX_YMUnification.antisym4_diag_zero
+#print axioms E2_IX_YMUnification.lichnerowicz_b1_vanishes_flat_R4
+#print axioms E2_IX_YMUnification.one_loop_a4_and_beta0_exact
+#print axioms E2_IX_YMUnification.asymptotic_freedom_criterion
+#print axioms E2_IX_YMUnification.koopman_semigroup_laws
+#print axioms E2_IX_YMUnification.koopman_exact_linearity_and_hom
+#print axioms E2_IX_YMUnification.koopman_linfty_contractive
+#print axioms E2_IX_YMUnification.sqStep_add
+#print axioms E2_IX_YMUnification.nonlinear_flow_linear_koopman_witness
+#print axioms E2_IX_YMUnification.christoffel_S3_ricci_derivation
+#print axioms E2_IX_YMUnification.induced_S3_ricci_scalar_exact_six
+#print axioms E2_IX_YMUnification.kvbll_noncartan_partition
+#print axioms E2_IX_YMUnification.linear_secular_truncation_turns_negative
+#print axioms E2_IX_YMUnification.nonabelian_su2_noncartan_commutator
+#print axioms E2_IX_YMUnification.sigma_screened_monotone
+#print axioms E2_IX_YMUnification.ym_gradient_flow_dissipation_nonpos
+#print axioms E2_IX_YMUnification.CheckNegative.N1_curved_ricci_breaks_b1
+#print axioms E2_IX_YMUnification.CheckNegative.N2_nf17_breaks_su3_asymptotic_freedom
+#print axioms E2_IX_YMUnification.CheckNegative.N3_abelian_u1_zero_noncartan
+#print axioms E2_IX_YMUnification.CheckNegative.N4_odd_exponent_and_negative_tension_fail

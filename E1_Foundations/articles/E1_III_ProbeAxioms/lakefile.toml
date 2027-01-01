@@ -1,0 +1,9 @@
+name = "E1_III_ProbeAxioms"
+version = "0.1.0"
+defaultTargets = ["E1_III_ProbeAxioms"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "E1_III_ProbeAxioms"

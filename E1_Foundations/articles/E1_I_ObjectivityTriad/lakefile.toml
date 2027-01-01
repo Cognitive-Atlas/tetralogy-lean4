@@ -1,0 +1,9 @@
+name = "E1_I_ObjectivityTriad"
+version = "0.1.0"
+defaultTargets = ["E1_I_ObjectivityTriad"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "E1_I_ObjectivityTriad"

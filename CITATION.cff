@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Tetralogy Lean 4 Verification Suite — Zero-Mathlib Core (E1 & E2)"
+message: "If you use this verification suite, please cite the accompanying HAL preprints."
+type: software
+authors:
+  - family-names: "Déchery"
+    given-names: "Fabien"
+    orcid: "https://orcid.org/0009-0004-3609-4683"
+    affiliation: "Cognitive Atlas (Independent Research Lab), France"
+version: "1.1.0"
+date-released: "2027-01-01"
+license: "MIT"
+repository-code: "https://github.com/Cognitive-Atlas/tetralogy-lean4"

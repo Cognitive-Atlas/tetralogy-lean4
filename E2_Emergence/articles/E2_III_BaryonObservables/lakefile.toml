@@ -1,0 +1,9 @@
+name = "E2_III_BaryonObservables"
+version = "0.2.0"
+defaultTargets = ["E2_III_BaryonObservables"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "E2_III_BaryonObservables"

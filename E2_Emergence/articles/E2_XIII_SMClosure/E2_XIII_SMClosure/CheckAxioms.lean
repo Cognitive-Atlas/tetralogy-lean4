@@ -1,0 +1,32 @@
+import E2_XIII_SMClosure
+
+#print axioms E2_XIII_SMClosure.pure_AF_zero_order
+#print axioms E2_XIII_SMClosure.pure_AF_DR_commutes
+#print axioms E2_XIII_SMClosure.pure_AF_first_order
+#print axioms E2_XIII_SMClosure.pure_AF_rep_zero_leptoquarks
+#print axioms E2_XIII_SMClosure.pure_AF_opp_zero_leptoquarks
+#print axioms E2_XIII_SMClosure.canonicalFiniteSMContract
+#print axioms E2_XIII_SMClosure.pure_AF_gauge_zero_leptoquarks
+#print axioms E2_XIII_SMClosure.pure_AF_gauge_zero_leptoquarks_unconditional
+#print axioms E2_XIII_SMClosure.sm_12_bosons_zero_leptoquarks_unconditional
+#print axioms E2_XIII_SMClosure.sm_12_bosons_skew_hermitian
+#print axioms E2_XIII_SMClosure.sm_12_bosons_linearly_independent
+#print axioms E2_XIII_SMClosure.sm_12_bosons_span_all_skew_unimodular
+#print axioms E2_XIII_SMClosure.exact_16_SM_hypercharges
+#print axioms E2_XIII_SMClosure.exact_hypercharge_normalization_and_orthogonality
+#print axioms E2_XIII_SMClosure.higgs_doublet_exact_rank_4
+#print axioms E2_XIII_SMClosure.higgs_doublet_span_exact_4
+#print axioms E2_XIII_SMClosure.higgs_mode_zero_leptoquarks
+#print axioms E2_XIII_SMClosure.flux_nogo_pointwise
+#print axioms E2_XIII_SMClosure.flux_nogo_M3
+#print axioms E2_XIII_SMClosure.flux_runaway_below_any_bound
+#print axioms E2_XIII_SMClosure.ce2_no_runaway_lower_bound
+#print axioms E2_XIII_SMClosure.regime3_CE2_M3_global_min_all_M_and_area
+#print axioms E2_XIII_SMClosure.regime3_CE1_M3_beats_1245_at_optima
+#print axioms E2_XIII_SMClosure.quarter_period_strict_minimum
+#print axioms E2_XIII_SMClosure.pure_su2_exact_quarter_period
+#print axioms E2_XIII_SMClosure.bosonic_interior_unstable
+#print axioms E2_XIII_SMClosure.N1_su5_leptoquark_violates_zero_leptoquarks
+#print axioms E2_XIII_SMClosure.N2_flux_nogo_requires_no_collapse
+#print axioms E2_XIII_SMClosure.N3_pure_bosonic_quarter_period_unstable
+#print axioms E2_XIII_SMClosure.N4_pati_salam_breaks_first_order_on_DR

@@ -1,0 +1,48 @@
+import E2_XIV_FlavorHopfUnification
+
+-- ExactRings
+#print axioms E2_XIV_FlavorHopfUnification.GaussInt.mul_conj_im
+#print axioms E2_XIV_FlavorHopfUnification.GaussInt.mul_conj_re_nonneg
+#print axioms E2_XIV_FlavorHopfUnification.EisensteinInt.cyclotomic_sum_zero
+#print axioms E2_XIV_FlavorHopfUnification.EisensteinInt.sum_powW_zero_of_ne_mod3
+
+-- KleinObstruction (Prop. 1, Thm. 1, Prop. 2)
+#print axioms E2_XIV_FlavorHopfUnification.prop1_ramanujan_S4_identity
+#print axioms E2_XIV_FlavorHopfUnification.prop1_V0_boundary_values
+#print axioms E2_XIV_FlavorHopfUnification.thm1_degree1_boundary_obstruction
+#print axioms E2_XIV_FlavorHopfUnification.thm1_F2_exact_w_expansion
+#print axioms E2_XIV_FlavorHopfUnification.thm1_degree2_discriminant_identity
+#print axioms E2_XIV_FlavorHopfUnification.thm1_degree2_real_roots_no_interior
+#print axioms E2_XIV_FlavorHopfUnification.thm1_V0_exact_saddle_and_zero
+#print axioms E2_XIV_FlavorHopfUnification.thm1_weight_zero_monomial_strict_boundary
+#print axioms E2_XIV_FlavorHopfUnification.prop2_z3_avg_charged_vanishes
+#print axioms E2_XIV_FlavorHopfUnification.prop2_z3_avg_rank1_and_commutator_zero
+
+-- ParityStrongCP (Branch I Parity P + ADE combinatorics)
+#print axioms E2_XIV_FlavorHopfUnification.mat3_det_dag_eq_conj
+#print axioms E2_XIV_FlavorHopfUnification.hermitian_mat3_det_im_zero
+#print axioms E2_XIV_FlavorHopfUnification.mat3_mul_self_dag_hermitian
+#print axioms E2_XIV_FlavorHopfUnification.mat3_det_mul
+#print axioms E2_XIV_FlavorHopfUnification.parity_seesaw_det_real_nonneg
+#print axioms E2_XIV_FlavorHopfUnification.s4_and_a4_combinatorics_exact
+#print axioms E2_XIV_FlavorHopfUnification.ade_unique_three_1d_irreps
+
+-- HopfBundleConjugation (Thm. 2, Thm. 3, SM charges, Prop. 3.2)
+#print axioms E2_XIV_FlavorHopfUnification.thm2_hopf_conjugation_classification
+#print axioms E2_XIV_FlavorHopfUnification.thm2_trivial_zero_flux_solution
+#print axioms E2_XIV_FlavorHopfUnification.thm2_majorana_bundle_O4
+#print axioms E2_XIV_FlavorHopfUnification.thm3_lll_axisymmetric_strongCP_zero
+#print axioms E2_XIV_FlavorHopfUnification.thm3_post_crossing_uR_chiral_shift
+#print axioms E2_XIV_FlavorHopfUnification.sm16_hypercharge_trace_identities
+#print axioms E2_XIV_FlavorHopfUnification.prop3_pairwise_dot_cp_even
+#print axioms E2_XIV_FlavorHopfUnification.prop3_chiral_tet_volume_reverses
+
+-- CheckNegative (N1..N8)
+#print axioms E2_XIV_FlavorHopfUnification.N1_complex_roots_break_boundary_obstruction
+#print axioms E2_XIV_FlavorHopfUnification.N2_non_weight_zero_violates_thm1_hypothesis
+#print axioms E2_XIV_FlavorHopfUnification.N3_non_hermitian_breaks_det_reality
+#print axioms E2_XIV_FlavorHopfUnification.N4_incompatible_hopf_charges_fail_conjugation
+#print axioms E2_XIV_FlavorHopfUnification.N5_nonzero_MH_breaks_thm3
+#print axioms E2_XIV_FlavorHopfUnification.N6_post_crossing_breaks_psi_invariance
+#print axioms E2_XIV_FlavorHopfUnification.N7_coplanar_tetrahedron_has_zero_volume
+#print axioms E2_XIV_FlavorHopfUnification.N8_unaveraged_escapes_rank1_collapse

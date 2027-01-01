@@ -1,0 +1,9 @@
+name = "E2_0_StructuralStabilization"
+version = "0.1.0"
+defaultTargets = ["E2_0_StructuralStabilization"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "E2_0_StructuralStabilization"

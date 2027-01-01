@@ -1,0 +1,78 @@
+name = "E2_Emergence"
+version = "0.2.0"
+defaultTargets = ["E2_Emergence"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "E2_0_StructuralStabilization"
+path = "../articles/E2_0_StructuralStabilization"
+
+[[require]]
+name = "E2_I_SpectralEmergence"
+path = "../articles/E2_I_SpectralEmergence"
+
+[[require]]
+name = "E2_II_EmergentChirality"
+path = "../articles/E2_II_EmergentChirality"
+
+[[require]]
+name = "E2_III_BaryonObservables"
+path = "../articles/E2_III_BaryonObservables"
+
+[[require]]
+name = "E2_IV_SelfConsistency"
+path = "../articles/E2_IV_SelfConsistency"
+
+[[require]]
+name = "E2_V_EmergentLagrangian"
+path = "../articles/E2_V_EmergentLagrangian"
+
+[[require]]
+name = "E2_VII_NucleonIdentity"
+path = "../articles/E2_VII_NucleonIdentity"
+
+[[require]]
+name = "E2_VIII_SpectralTruncation"
+path = "../articles/E2_VIII_SpectralTruncation"
+
+[[require]]
+name = "E2_IX_YMUnification"
+path = "../articles/E2_IX_YMUnification"
+
+[[require]]
+name = "E2_X_MultiBaryon"
+path = "../articles/E2_X_MultiBaryon"
+
+[[require]]
+name = "E2_XI_NuclearStructure"
+path = "../articles/E2_XI_NuclearStructure"
+
+[[require]]
+name = "E2_XII_UnifiedAtom"
+path = "../articles/E2_XII_UnifiedAtom"
+
+[[require]]
+name = "E2_XIII_SMClosure"
+path = "../articles/E2_XIII_SMClosure"
+
+[[require]]
+name = "E2_XIV_FlavorHopfUnification"
+path = "../articles/E2_XIV_FlavorHopfUnification"
+
+# Inter-programme Tetralogy dependencies (0-Mathlib E1 Foundation pieces)
+[[require]]
+name = "E1_II_StructuralStability"
+path = "../../E1_Foundations/articles/E1_II_StructuralStability"
+
+[[require]]
+name = "E1_III_ProbeAxioms"
+path = "../../E1_Foundations/articles/E1_III_ProbeAxioms"
+
+[[require]]
+name = "E1_IV_Screening"
+path = "../../E1_Foundations/articles/E1_IV_Screening"
+
+[[lean_lib]]
+name = "E2_Emergence"

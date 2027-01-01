@@ -1,0 +1,9 @@
+name = "E2_I_SpectralEmergence"
+version = "0.1.0"
+defaultTargets = ["E2_I_SpectralEmergence"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "E2_I_SpectralEmergence"

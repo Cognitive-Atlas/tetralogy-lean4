@@ -1,0 +1,9 @@
+name = "E2_XI_NuclearStructure"
+version = "0.2.0"
+defaultTargets = ["E2_XI_NuclearStructure"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "E2_XI_NuclearStructure"

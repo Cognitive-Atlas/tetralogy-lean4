@@ -1,0 +1,13 @@
+import E2_VII_NucleonIdentity
+
+#print axioms E2_VII_NucleonIdentity.radial_cpt_mirror_proposition
+#print axioms E2_VII_NucleonIdentity.cpt_eigenpair_isometry
+#print axioms E2_VII_NucleonIdentity.sumObs_neg_even
+#print axioms E2_VII_NucleonIdentity.channel_paired_cpt_invariance
+#print axioms E2_VII_NucleonIdentity.all_orders_f_parity_theorem
+#print axioms E2_VII_NucleonIdentity.wzw_baryon_density_odd_under_inversion
+#print axioms E2_VII_NucleonIdentity.collective_cpt_involution
+#print axioms E2_VII_NucleonIdentity.cpt_beta_width_invariant
+#print axioms E2_VII_NucleonIdentity.N1_fixed_kappa_breaks_cpt_mirror
+#print axioms E2_VII_NucleonIdentity.N2_wzw_baryon_number_flips_sign
+#print axioms E2_VII_NucleonIdentity.N3_c_odd_observable_flips_under_conjugation

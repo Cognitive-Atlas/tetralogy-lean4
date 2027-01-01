@@ -1,0 +1,33 @@
+name = "E1_Foundations"
+version = "0.1.0"
+defaultTargets = ["E1_Foundations"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "E1_I_ObjectivityTriad"
+path = "../articles/E1_I_ObjectivityTriad"
+
+[[require]]
+name = "E1_II_StructuralStability"
+path = "../articles/E1_II_StructuralStability"
+
+[[require]]
+name = "E1_III_ProbeAxioms"
+path = "../articles/E1_III_ProbeAxioms"
+
+[[require]]
+name = "E1_IV_Screening"
+path = "../articles/E1_IV_Screening"
+
+[[require]]
+name = "E1_V_QGCategoryError"
+path = "../articles/E1_V_QGCategoryError"
+
+[[require]]
+name = "E1_VI_DoubleSolution"
+path = "../articles/E1_VI_DoubleSolution"
+
+[[lean_lib]]
+name = "E1_Foundations"

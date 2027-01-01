@@ -1,0 +1,16 @@
+import E2_I_SpectralEmergence
+
+#print axioms E2_I_SpectralEmergence.nucleon_delta_casimir_splitting
+#print axioms E2_I_SpectralEmergence.su3_octet_decuplet_selection
+#print axioms E2_I_SpectralEmergence.gell_mann_okubo_exact_identity
+#print axioms E2_I_SpectralEmergence.hopf_gell_mann_nishijima_charges
+#print axioms E2_I_SpectralEmergence.deuteron_fr_selection
+#print axioms E2_I_SpectralEmergence.deuteron_ground_state_unique
+#print axioms E2_I_SpectralEmergence.order_2T_eq_24
+#print axioms E2_I_SpectralEmergence.triton_2T_multiplicities
+#print axioms E2_I_SpectralEmergence.order_O_eq_24
+#print axioms E2_I_SpectralEmergence.alpha_particle_O_to_D3_multiplicities
+#print axioms E2_I_SpectralEmergence.N1_untwisted_C2_forbids_deuteron
+#print axioms E2_I_SpectralEmergence.N2_reversed_inertia_flips_deuteron
+#print axioms E2_I_SpectralEmergence.N3_antiquark_nonzero_triality
+#print axioms E2_I_SpectralEmergence.N4_singlet_excluded_by_YR_one

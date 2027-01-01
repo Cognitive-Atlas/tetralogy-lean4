@@ -1,0 +1,9 @@
+name = "E2_II_EmergentChirality"
+version = "0.1.0"
+defaultTargets = ["E2_II_EmergentChirality"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "E2_II_EmergentChirality"

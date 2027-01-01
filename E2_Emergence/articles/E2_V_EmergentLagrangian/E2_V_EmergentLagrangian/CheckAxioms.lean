@@ -1,0 +1,15 @@
+import E2_V_EmergentLagrangian
+
+#print axioms E2_V_EmergentLagrangian.cl3_a8_explicit_polynomial
+#print axioms E2_V_EmergentLagrangian.pure_AF_zero_order
+#print axioms E2_V_EmergentLagrangian.pure_AF_DR_commutes
+#print axioms E2_V_EmergentLagrangian.pure_AF_first_order
+#print axioms E2_V_EmergentLagrangian.e2V_certified_AF
+#print axioms E2_V_EmergentLagrangian.step_well_threshold_iff
+#print axioms E2_V_EmergentLagrangian.step_well_critical_rational_bracket
+#print axioms E2_V_EmergentLagrangian.step_well_unit_radius_above_threshold
+#print axioms E2_V_EmergentLagrangian.subcritical_window_spectral_isolation
+#print axioms E2_V_EmergentLagrangian.three_generation_dim_96
+#print axioms E2_V_EmergentLagrangian.N1_perturbed_gamma_violates_ko6
+#print axioms E2_V_EmergentLagrangian.N2_subthreshold_step_well_fails
+#print axioms E2_V_EmergentLagrangian.N3_su5_leptoquark_violates_zero_leptoquarks

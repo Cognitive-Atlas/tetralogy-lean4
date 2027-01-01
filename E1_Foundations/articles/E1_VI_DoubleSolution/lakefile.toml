@@ -1,0 +1,9 @@
+name = "E1_VI_DoubleSolution"
+version = "0.1.0"
+defaultTargets = ["E1_VI_DoubleSolution"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "E1_VI_DoubleSolution"

@@ -1,0 +1,33 @@
+import E1_III_ProbeAxioms
+
+#print axioms E1_III_ProbeAxioms.lorentz_interval_invariant
+#print axioms E1_III_ProbeAxioms.boost_inverse_identity
+#print axioms E1_III_ProbeAxioms.velocity_composition_subluminal
+#print axioms E1_III_ProbeAxioms.probe_forward_cone
+#print axioms E1_III_ProbeAxioms.tachyon_exclusion_forward_cone
+#print axioms E1_III_ProbeAxioms.kvn_diagonal_commutes_3
+#print axioms E1_III_ProbeAxioms.kvn_pointwise_commutes
+#print axioms E1_III_ProbeAxioms.Q_proj_symmetric
+#print axioms E1_III_ProbeAxioms.Q_proj_idempotent_scaled
+#print axioms E1_III_ProbeAxioms.A_B_commute_before_truncation
+#print axioms E1_III_ProbeAxioms.toeplitz_commutator_entry_01
+#print axioms E1_III_ProbeAxioms.toeplitz_compression_breaks_commutativity
+#print axioms E1_III_ProbeAxioms.embedded_probe_forward_cone
+#print axioms E1_III_ProbeAxioms.c4_constitutive_regress_fixed_point
+#print axioms E1_III_ProbeAxioms.kvn_diagonal_commutes_N
+#print axioms E1_III_ProbeAxioms.toeplitz_compression_noncomm_N
+#print axioms E1_III_ProbeAxioms.six_syntax_lattice_cardinality
+#print axioms E1_III_ProbeAxioms.classical_relaxation_arrows
+#print axioms E1_III_ProbeAxioms.d_qft_d_gr_incomparable
+#print axioms E1_III_ProbeAxioms.hbar_positive_survives_G_zero
+#print axioms E1_III_ProbeAxioms.classical_GR_survives_hbar_zero
+#print axioms E1_III_ProbeAxioms.mul_succ_even
+#print axioms E1_III_ProbeAxioms.complex_satisfies_local_tomography
+#print axioms E1_III_ProbeAxioms.real_violates_local_tomography_all
+#print axioms E1_III_ProbeAxioms.quaternionic_violates_local_tomography_all
+#print axioms E1_III_ProbeAxioms.radial_dirac_cpt_involution
+#print axioms E1_III_ProbeAxioms.prop5_chiral_conjugation_involution
+#print axioms E1_III_ProbeAxioms.N1_uncompressed_kvn_stays_commutative
+#print axioms E1_III_ProbeAxioms.N2_tachyon_fails_boosted_positivity
+#print axioms E1_III_ProbeAxioms.N3_naive_profile_flip_fails_cpt
+#print axioms E1_III_ProbeAxioms.N4_galilean_addition_breaks_speed_bound
